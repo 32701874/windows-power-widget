@@ -1,0 +1,19 @@
+# 构建输出与下载的第三方包
+bin/
+packages/
+*.zip
+
+# 由 tools/make-icon.ps1 生成，不提交二进制资源
+src/app.ico
+docs/icon-preview.png
+
+# 本地备份、安装包与日志
+build.ps1.orig
+PawnIO_setup.exe
+*.log
+
+# 编辑器与系统文件
+.vscode/
+*.suo
+*.user
+Thumbs.db
